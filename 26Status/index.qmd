@@ -1,0 +1,164 @@
+---
+title: "[Kuncel & Tellegen (2009)]{style='color: #4287f5'} vs [Edwards (1953)]{style='color: #d42c61'}: Project Status"
+date: today
+format: revealjs
+theme: dark
+mouse-wheel: true
+logo: https://thumb.wikimedia.org/wikipedia/en/thumb/2/23/University_of_Wisconsin-Stout_Polytechnic_Logo.svg/3840px-University_of_Wisconsin-Stout_Polytechnic_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+bibliography: ../temp.bib
+---
+
+## Project overview
+
+::: {.columns}
+
+::: {.column width="50%"}
+
++ @edwards_relationship_1953 proposed direct item ratings (to indicate how "desirable" an item is)  
++ @kuncel_conceptual_2009 proposed a revision -- rate the response category rather than the item *stem*
+
+:::
+
+::: {.column width="50%" .fragment}
+
+### Research questions:  
+
+1. Do the 2 procedures produce [similar]{.underline} or [unique]{.underline} information?
+2. Does [***type***]{.underline} of item matter? (linear, non--linear, etc.)
+3. Is the @kuncel_conceptual_2009 procedure [***more difficult***]{.underline}?  
+
+
+:::
+
+:::
+
+## "Difficulty" as response latency 
+
+::: {.columns}
+
+::: {.column width="50%"}
+ 
++ surprising (180° from expectation) finding from initial data  
+  + *n*=37, but within--subjects/repeated measures  
+  
+::: {.fragment fragment-index=1}
++ possibly due to confound across procedures???  
+  + **5** vs **9** response options
+
+:::
+
+:::
+
+::: {.column width="50%"}
+
+:::
+
+:::
+
+![](5vs9.png){.absolute right="-100" bottom="320" height="250" .fragment .fade-out fragment-index=1}
+
+![](KT.JPG){.absolute right="-80" bottom="280" height="300" .fragment .fade-in fragment-index=1}
+
+![](edwards.JPG){.absolute right="-120" bottom="30" height="200" .fragment .fade-in fragment-index=1}
+
+## Fall '26 extension
+
+::: {.columns}
+
+::: {.column width="50%"}
+ 
++ re--administer with 5 options across both conditions (KT & Edwards)  
+
+::: {.fragment fragment-index=2}
++ currently "nested" design  
+  + possibly trivial -- occurs with [*counterbalancing*]{.underline}, not true experimental conditions
+  
+:::
+
+:::
+
+::: {.column width="50%"}
+
+:::
+
+:::
+
+![](latencyconds1.png){.absolute right="-130" bottom="170"}
+
+![](latencyconds2.png){.absolute right="-130" bottom="170" .fragment .fade-in-then-out fragment-index=1}
+
+![](latencyconds.png){.absolute right="-130" bottom="170" .fragment .fade-in fragment-index=2}
+
+## Next semester...
+
+...administer the missing cell
+
+![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHR2a3N5d2s3ejc5MzQ5bWlqZ2tobndsOWxxZmthOHdyb2Q2NGNucSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/10KpOGFaZNjqnK/giphy.gif)
+
+## Stronger contribution... 
+
+...for SIOP/MPA -- closes a methodological gap
+
+![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHQyajR6eXkxOG96MWowdjN4ZnU3cjBydHRhcmRpaGlpNmEwaG5wMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kIFIqfIiNEx0fRCfdz/giphy.gif)
+
+## Initial question:
+
++ where does the new data plot relative to the established trends?
+
+![](5vs9NEW.png){.absolute left="-10" bottom="20" height="450"}
+
+## Data wrangling
+
+::: {.columns}
+
+::: {.column width="45%" .fragment .semi-fade-out fragment-index=1}
+
+### Generally:
+
++ [always]{.underline} needs remediation from raw form
++ varnames vs labels vs index number
++ "long" vs "wide" format
++ variable definitions (number vs character)
+
+:::
+
+::: {.column width="55%" .fragment .fade-in fragment-index=1}
+
+### This project:
+
++ latencies & responses recorded separately
++ data in "long" format
++ individual respondents identified by timestamp  
+  + only possible with serial administration
+
+:::
+
+:::
+
+## Data
+
+::: {.columns}
+
+::: {.column width="33%"}
+
+### KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(9)
+
+{{< downloadthis https://github.com/jtkulas/Kuncel/blob/master/newlatencies/latency_events_rows%20(kt).csv label="latencies" icon="clock-history" type="success" >}}
+
+:::
+
+::: {.column width="33%"}
+
+### Edwards(9) {{< iconify akar-icons:arrow-right-thick >}} KT 
+
+:::
+
+::: {.column width="33%"}
+
+### KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(5)
+
+:::
+
+:::
+
+## References
