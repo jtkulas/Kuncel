@@ -141,21 +141,20 @@ bibliography: ../temp.bib
 
 ::: {.column width="33%"}
 
-### KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(9)
+### [KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(9)]{style="font-size: .7em;"}
 
-{{< downloadthis https://github.com/jtkulas/Kuncel/blob/master/newlatencies/latency_events_rows%20(kt).csv label="latencies" icon="clock-history" type="success" >}}
-
-:::
-
-::: {.column width="33%"}
-
-### Edwards(9) {{< iconify akar-icons:arrow-right-thick >}} KT 
 
 :::
 
 ::: {.column width="33%"}
 
-### KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(5)
+### [Edwards(9) {{< iconify akar-icons:arrow-right-thick >}} KT]{style="font-size: .7em;"} 
+
+:::
+
+::: {.column width="33%"}
+
+### [KT {{< iconify akar-icons:arrow-right-thick >}} Edwards(5)]{style="font-size: .7em;"}
 
 :::
 
