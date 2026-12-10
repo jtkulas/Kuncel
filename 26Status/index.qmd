@@ -1,5 +1,5 @@
 ---
-title: "[Kuncel & Tellegen (2009)]{style='color: #4287f5'} vs [Edwards (1953)]{style='color: #d42c61'}: Project Status"
+title: "[Kuncel & Tellegen (2009)]{style='color: #4287f5'} vs [Edwards (1953)]{style='color: #d42c61'}:<br> {{< iconify emojione:boxing-glove >}}Project Status{{< iconify icon-park:bell-ring >}}"
 author: "<https://jtkulas.github.io/Kuncel/26Status/>"
 date: today
 format: 
@@ -133,8 +133,9 @@ bibliography: ../temp.bib
 ### This project:
 
 + latencies & responses recorded separately
++ practice sessions in data
 + data in "long" format
-+ individual respondents identified by timestamp  
++ individual respondents matched by timestamp  
   + only possible with serial administration
 
 :::
@@ -214,6 +215,30 @@ All test cases [April 7]{.underline} or earlier
    class="btn btn-danger btn-lg">
   <i class="bi bi-download"></i> NEW Latencies
 </a>
+
+:::
+
+:::
+
+## Codebook^[...kinda/sorta -- actually more of a "notational conventions" acknowledgement.]
+
+::: {.columns}
+
+::: {.column width="50%"}
+
++ 7 item "types": `poslinear`, `witch`, `OPhook`, `Neghook`, `Flat`, `NegLinear`, `PosHook`
+  + two administrations of 7 within each condition
++ 2 practice items (each condition)
+
+
+:::
+
+::: {.column width="50%"}
+
++ KT responses labeled: `EH_`, `AA_`, `A_`, `BA_`, `EL_`  
++ `page_id` labeled: `1/2`, `1a/2a`, `1a/2b`, `1a/2c`, `1a/2d`  
+  + `AA_` matches `1a`
++ `latency` variable is DV (should exclude outliers)
 
 :::
 
