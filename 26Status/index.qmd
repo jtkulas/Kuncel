@@ -111,7 +111,9 @@ bibliography: ../temp.bib
 
 + where does the new data plot relative to the established trends?
 
-![](5vs9NEW.png){.absolute left="-10" bottom="20" height="450"}
+![](5vs9.png){.absolute left="-10" bottom="20" height="450" .fragment .fade-out fragment-index=1}
+
+![](5vs9NEW.png){.absolute left="-10" bottom="20" height="450" .fragment .fade-in fragment-index=1}
 
 ## Data wrangling
 
