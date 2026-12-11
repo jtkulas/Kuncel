@@ -238,7 +238,7 @@ All test cases [April 7]{.underline} or earlier
 ::: {.column width="50%"}
 
 + KT responses labeled: `EH_`, `AA_`, `A_`, `BA_`, `EL_`  
-+ `page_id` labeled: `1/2`, `1a/2a`, `1a/2b`, `1a/2c`, `1a/2d`  
++ `page_id` labeled: `1/2`, `1a/2a`, `1b/2b`, `1c/2c`, `1d/2d`  
   + `AA_` matches `1a`
 + `latency` variable is DV (should exclude outliers)
 
